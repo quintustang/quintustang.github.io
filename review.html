@@ -33,7 +33,7 @@ textarea{min-height:84px;resize:vertical}
 input[type=text]:focus,textarea:focus{outline:3px solid #e0663f;outline-offset:1px}
 .check{display:flex;gap:10px;align-items:flex-start;font-size:14px}
 .check input{width:20px;height:20px;margin-top:2px;flex:none}
-button{background:#25a244;color:#fff;border:0;border-radius:999px;padding:15px;font:700 17px 'Noto Sans SC',sans-serif;cursor:pointer;min-height:52px}
+button{width:100%;background:#25a244;color:#fff;border:0;border-radius:999px;padding:15px;font:700 17px 'Noto Sans SC',sans-serif;cursor:pointer;min-height:52px}
 button:disabled{background:#c3d0d2;cursor:not-allowed}
 button:focus-visible{outline:3px solid #e0663f;outline-offset:2px}
 .err{color:#b3261e;font-size:14px;margin:-8px 0 0;min-height:1em}
@@ -112,7 +112,7 @@ f.addEventListener('submit',ev=>{
   if(!n){e.textContent='请填一个称呼（可以只写姓或缩写）';return}
   if(!c){e.textContent='请勾选同意，才能放上网站';return}
   const msg=['【网站评价】','星级：'+'★'.repeat(+s.value)+'☆'.repeat(5-s.value),
-    tags.length?'满意：'+tags.join('、'):'',t?'留言：'+t:'','称呼：'+n,'✔ 同意公开显示'].filter(Boolean).join('\n');
+    tags.length?'满意：'+tags.join('、'):'',t?'留言：'+t:'','称呼：'+n,'同意公开显示：是'].filter(Boolean).join('\n');
   url='https://wa.me/60174923716?text='+encodeURIComponent(msg);
   f.style.display='none';d.classList.add('show');
   window.location.href=url;
