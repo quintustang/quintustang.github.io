@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>给 Quintus 留个评价</title>
+<meta name="description" content="10 秒给 Quintus Tang 的遗嘱与信托规划服务留个评价。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#12343b;color:#1d2a2d;font:16px/1.6 'Noto Sans SC',system-ui,sans-serif;min-height:100vh;display:flex;justify-content:center;padding:24px 16px}
+.card{background:#fff;border-radius:24px;max-width:480px;width:100%;padding:28px 24px;display:flex;flex-direction:column;gap:22px;align-self:flex-start}
+.head{display:flex;gap:14px;align-items:center}
+.head img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:top}
+h1{margin:0;font-family:'Noto Serif SC',serif;font-size:24px;line-height:1.25;color:#12343b}
+.sub{margin:2px 0 0;font-size:14px;color:#5d6e71}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+legend{font-weight:700;color:#12343b;margin-bottom:10px;padding:0}
+legend small{font-weight:400;color:#5d6e71}
+.stars{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:4px}
+.stars input{position:absolute;opacity:0;pointer-events:none}
+.stars label{font-size:40px;line-height:1;color:#d4dfe0;cursor:pointer;padding:2px;min-width:44px;text-align:center}
+.stars input:checked~label,.stars label:hover,.stars label:hover~label{color:#e0663f}
+.stars input:focus-visible+label{outline:3px solid #e0663f;outline-offset:2px;border-radius:6px}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tags input{position:absolute;opacity:0;pointer-events:none}
+.tags label{border:1.5px solid #c3d0d2;border-radius:999px;padding:10px 16px;cursor:pointer;font-weight:500;min-height:44px;display:flex;align-items:center;user-select:none}
+.tags input:checked+label{background:#12343b;border-color:#12343b;color:#fff}
+.tags input:focus-visible+label{outline:3px solid #e0663f;outline-offset:2px}
+input[type=text],textarea{font:inherit;font-size:16px;width:100%;padding:12px 14px;border:1.5px solid #c3d0d2;border-radius:12px}
+textarea{min-height:84px;resize:vertical}
+input[type=text]:focus,textarea:focus{outline:3px solid #e0663f;outline-offset:1px}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:14px}
+.check input{width:20px;height:20px;margin-top:2px;flex:none}
+button{background:#25a244;color:#fff;border:0;border-radius:999px;padding:15px;font:700 17px 'Noto Sans SC',sans-serif;cursor:pointer;min-height:52px}
+button:disabled{background:#c3d0d2;cursor:not-allowed}
+button:focus-visible{outline:3px solid #e0663f;outline-offset:2px}
+.err{color:#b3261e;font-size:14px;margin:-8px 0 0;min-height:1em}
+.done{display:none;text-align:center;flex-direction:column;gap:12px}
+.done.show{display:flex}
+.done .big{font-size:48px;color:#e0663f}
+.note{font-size:12px;color:#5d6e71;text-align:center;margin:0}
+a{color:#12343b}
+</style>
+</head>
+<body>
+<main class="card">
+<div class="head">
+<img src="portrait.jpg" alt="">
+<div><h1>给 Quintus 留个评价</h1><p class="sub">点一点就好，10 秒完成</p></div>
+</div>
+
+<form id="f" novalidate>
+<fieldset>
+<legend>1. 你会给几颗星？</legend>
+<div class="stars" role="radiogroup" aria-label="星级">
+<input type="radio" name="s" id="s5" value="5"><label for="s5" title="5 星">★</label>
+<input type="radio" name="s" id="s4" value="4"><label for="s4" title="4 星">★</label>
+<input type="radio" name="s" id="s3" value="3"><label for="s3" title="3 星">★</label>
+<input type="radio" name="s" id="s2" value="2"><label for="s2" title="2 星">★</label>
+<input type="radio" name="s" id="s1" value="1"><label for="s1" title="1 星">★</label>
+</div>
+</fieldset>
+<br>
+<fieldset>
+<legend>2. 哪些地方你最满意？<small>（可多选）</small></legend>
+<div class="tags" id="tags"></div>
+</fieldset>
+<br>
+<fieldset>
+<legend>3. 想多说一句吗？<small>（可不填）</small></legend>
+<textarea id="t" maxlength="200" placeholder="例如：帮我把房产和保险都安排清楚了"></textarea>
+</fieldset>
+<br>
+<fieldset>
+<legend>4. 网站上怎么称呼你？</legend>
+<input type="text" id="n" maxlength="30" placeholder="例如：陈先生，工程师 / L.T. 妈妈">
+</fieldset>
+<br>
+<label class="check"><input type="checkbox" id="c">我同意把这则评价（含以上称呼）放在 Quintus 的网站上。</label>
+<br>
+<p class="err" id="e" role="alert"></p>
+<button type="submit" id="b">用 WhatsApp 送出评价</button>
+</form>
+
+<div class="done" id="d">
+<div class="big">♥</div>
+<h1>谢谢你！</h1>
+<p>WhatsApp 已经打开，按下"发送"就完成了。</p>
+<p class="note">没有自动打开？<a id="again" href="#">点这里再试一次</a></p>
+</div>
+
+<p class="note">评价会经 Quintus 确认后才显示在网站上 · <a href="index.html">回到网站</a></p>
+</main>
+
+<script>
+{
+const TAGS=['解释清楚','很有耐心','专业可靠','回复快','流程简单','值得推荐'];
+const box=document.getElementById('tags');
+box.innerHTML=TAGS.map((t,i)=>`<input type="checkbox" id="g${i}" value="${t}"><label for="g${i}">${t}</label>`).join('');
+const f=document.getElementById('f'),e=document.getElementById('e'),d=document.getElementById('d');
+let url='';
+f.addEventListener('submit',ev=>{
+  ev.preventDefault();e.textContent='';
+  const s=f.querySelector('input[name=s]:checked');
+  const tags=[...box.querySelectorAll('input:checked')].map(x=>x.value);
+  const t=document.getElementById('t').value.trim();
+  const n=document.getElementById('n').value.trim();
+  const c=document.getElementById('c').checked;
+  if(!s){e.textContent='请先选星级';return}
+  if(!n){e.textContent='请填一个称呼（可以只写姓或缩写）';return}
+  if(!c){e.textContent='请勾选同意，才能放上网站';return}
+  const msg=['【网站评价】','星级：'+'★'.repeat(+s.value)+'☆'.repeat(5-s.value),
+    tags.length?'满意：'+tags.join('、'):'',t?'留言：'+t:'','称呼：'+n,'✔ 同意公开显示'].filter(Boolean).join('\n');
+  url='https://wa.me/60174923716?text='+encodeURIComponent(msg);
+  f.style.display='none';d.classList.add('show');
+  window.location.href=url;
+});
+document.getElementById('again').addEventListener('click',ev=>{ev.preventDefault();if(url)window.location.href=url});
+}
+</script>
+</body>
+</html>

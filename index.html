@@ -27,6 +27,7 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}@media(prefers-reduced-motio
 <nav aria-label="主导航" style="display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px">
 <a href="#about" style="color:#fff;text-decoration:none;padding:10px 0">关于我</a>
 <a href="#services" style="color:#fff;text-decoration:none;padding:10px 0">服务</a>
+<a href="#reviews" style="color:#fff;text-decoration:none;padding:10px 0">顾客评价</a>
 <a href="#faq" style="color:#fff;text-decoration:none;padding:10px 0">常见问题</a>
 <a href="#contact" style="color:#fff;text-decoration:none;padding:10px 0">联系</a>
 <a href="#legal" style="color:#fff;text-decoration:none;padding:10px 0">隐私与条款</a>
@@ -139,6 +140,15 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}@media(prefers-reduced-motio
 </div>
 </section>
 
+<section id="reviews" style="padding:clamp(40px,5vw,80px) max(5vw,16px);background:#f6f3ee">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between">
+<h2 style="margin:0;font-family:'Noto Serif SC',serif;font-size:clamp(28px,3.4vw,40px);line-height:1.2;color:#12343b">顾客评价</h2>
+<a href="review.html" style="background:#12343b;color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px">我也来评价 ★</a>
+</div>
+<div id="rv" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px"></div>
+</div>
+</section>
 <section id="faq" style="padding:clamp(40px,5vw,80px) max(5vw,16px);background:#fff">
 <div style="max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:12px">
 <h2 style="margin:0 0 16px;font-family:'Noto Serif SC',serif;font-size:clamp(28px,3.4vw,40px);line-height:1.2;color:#12343b">常见问题 FAQ</h2>
@@ -172,5 +182,15 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}@media(prefers-reduced-motio
 <span style="display:flex;flex-wrap:wrap;gap:18px"><a href="https://wa.me/60174923716?text=%E4%BD%A0%E5%A5%BD%20Quintus%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E9%81%97%E5%98%B1%E8%A7%84%E5%88%92" style="color:#fff">WhatsApp</a><a href="https://quintus-tang.merlin.site" style="color:#fff">我的生活与分享</a><a href="#legal" style="color:#fff">隐私与条款</a></span>
 </footer>
 </div>
+<script>
+{
+/* 已确认的评价：Quintus 转发给 Claude 后加在这里。 stars 1-5, tags 数组, text 可空, name 称呼 */
+const REVIEWS=[];
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const el=document.getElementById('rv');
+el.innerHTML=REVIEWS.length?REVIEWS.map(r=>`<figure style="margin:0;background:#fff;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px"><div style="color:#e0663f;font-size:20px;letter-spacing:2px" aria-label="${esc(r.stars)} 星">${'★'.repeat(r.stars)}${'☆'.repeat(5-r.stars)}</div>${r.tags&&r.tags.length?`<div style="display:flex;flex-wrap:wrap;gap:6px">${r.tags.map(t=>`<span style="background:#eef4f4;color:#12343b;border-radius:999px;padding:3px 10px;font-size:13px">${esc(t)}</span>`).join('')}</div>`:''}${r.text?`<blockquote style="margin:0;font-size:16px">“${esc(r.text)}”</blockquote>`:''}<figcaption style="font-size:14px;color:#5d6e71">— ${esc(r.name)}</figcaption></figure>`).join('')
+:`<div style="grid-column:1/-1;background:#fff;border-radius:16px;padding:28px;text-align:center"><p style="margin:0 0 6px;font-weight:700;color:#12343b;font-size:18px">成为第一位留下评价的顾客</p><p style="margin:0;color:#5d6e71">点一点星级和标签，10 秒完成。</p></div>`;
+}
+</script>
 </body>
 </html>
