@@ -185,7 +185,9 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}@media(prefers-reduced-motio
 <script>
 {
 /* 已确认的评价：Quintus 转发给 Claude 后加在这里。 stars 1-5, tags 数组, text 可空, name 称呼 */
-const REVIEWS=[];
+const REVIEWS=[
+{"stars": 5, "tags": ["专业可靠", "流程简单"], "text": "从有遗嘱到没遗嘱，都有耐性的讲解每个过程", "name": "陈先生"},
+];
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const el=document.getElementById('rv');
 el.innerHTML=REVIEWS.length?REVIEWS.map(r=>`<figure style="margin:0;background:#fff;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px"><div style="color:#e0663f;font-size:20px;letter-spacing:2px" aria-label="${esc(r.stars)} 星">${'★'.repeat(r.stars)}${'☆'.repeat(5-r.stars)}</div>${r.tags&&r.tags.length?`<div style="display:flex;flex-wrap:wrap;gap:6px">${r.tags.map(t=>`<span style="background:#eef4f4;color:#12343b;border-radius:999px;padding:3px 10px;font-size:13px">${esc(t)}</span>`).join('')}</div>`:''}${r.text?`<blockquote style="margin:0;font-size:16px">“${esc(r.text)}”</blockquote>`:''}<figcaption style="font-size:14px;color:#5d6e71">— ${esc(r.name)}</figcaption></figure>`).join('')
