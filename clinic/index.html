@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<title>Quintus 保险与遗嘱｜找附近的诊所</title>
+<meta name="description" content="输入地区或 postcode，查附近的 Great Eastern 诊所。保险与遗嘱规划，WhatsApp 017-492 3716。">
+<meta property="og:type" content="website"><meta property="og:url" content="https://quintustang.github.io/clinic/">
+<meta property="og:title" content="Quintus｜保险与遗嘱规划"><meta property="og:description" content="查附近的 Great Eastern 诊所，一按就打电话或开 Waze。">
+<meta property="og:image" content="https://quintustang.github.io/clinic/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap">
+<style>
+:root{color-scheme:light;--bg:#e9efec;--ink:#0d3b33;--gold:#0d3b33;--sand:#17706e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "PingFang SC","Noto Sans SC","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:600px;margin:auto;padding:0 16px}
+h1,h2{font-family:"Songti SC","Noto Serif SC","Noto Serif CJK SC",serif;line-height:1.25;margin:0}
+h1{font-size:46px;font-weight:700;line-height:1.12}h2{font-size:34px}p{margin:8px 0}
+a:focus-visible,button:focus-visible{outline:3px solid #17706e;outline-offset:3px}
+.b{display:flex;align-items:center;justify-content:center;min-height:56px;padding:10px 18px;font-weight:700;font-size:18px;text-decoration:none;text-align:center;background:var(--gold);color:#fffaf0;margin-top:12px}
+.o{background:transparent;color:var(--gold);box-shadow:inset 0 0 0 2px var(--gold)}
+html[lang=en] .zh,html:not([lang=en]) .en{display:none}
+</style></head><body>
+<style>header{padding:0 0 48px}header img{display:block;width:100%;height:auto}@media(max-width:632px){header img{width:100vw;max-width:none;margin:0 -16px}}
+.l{display:flex;justify-content:flex-end;gap:4px;padding:8px 0}.l button{min-height:44px;padding:0 16px;border:0;background:none;color:var(--ink);font:inherit;font-size:16px;cursor:pointer}.l button[aria-pressed=true]{font-weight:700;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}</style>
+<header><div class="w">
+<div class="l"><button id="zh" aria-pressed="true">中文</button><button id="en" aria-pressed="false">English</button></div>
+<img src="poster.jpg" width="1080" height="1780" alt="Great Eastern、Finex &amp; Co Legacy Advisory 与 MSIG 标志。Quintus，Legacy Planner，保险与遗嘱规划。人寿与医疗：人寿保险、医疗卡、严重疾病保障、保障缺口分析。遗嘱：立遗嘱、遗嘱检视与更新、受益人安排、孩子监护人安排。一般保险：汽车保险、房屋保险、旅游保险、个人意外保险（MSIG）。服务：诊所与医院查询、保单检视、受益人更新、资产清单整理。WhatsApp 017-492 3716，Instagram @quintus_tang">
+<a class="b" href="https://wa.me/60174923716?text=Hi%20Quintus%EF%BC%8C%E6%88%91%E6%83%B3%E8%AF%A2%E9%97%AE" target="_blank" rel="noopener"><span class="zh">WhatsApp 联系 Quintus</span><span class="en">WhatsApp Quintus</span></a>
+<a class="b o" href="#find"><span class="zh">找附近的诊所</span><span class="en">Find a clinic near you</span></a>
+</div></header>
+<style>main{padding:48px 0 56px;background:#0d3b33;color:#f4f0e6}
+.tb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin:24px 0 10px}
+.tb button,.ch button,#more{font:inherit;min-height:52px;border:2px solid #a9ded3;background:none;color:#f4f0e6;cursor:pointer;padding:8px 10px}
+.tb button[aria-selected=true],.ch button[aria-pressed=true]{background:#a9ded3;color:#0d3b33;font-weight:700}
+main label{display:block;margin:16px 0 6px;font-size:16px}
+main input,main select{width:100%;height:54px;font:inherit;font-size:17px;border:0;border-radius:0;padding:0 14px;background:#fffdf7;color:#0d3b33}
+main :focus-visible{outline:3px solid #efd9a3;outline-offset:2px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.ch{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}.ch button{min-height:46px;padding:6px 16px;font-size:16px}
+#sum{margin:26px 0 6px;font-weight:700}#res h3{font-size:16px;margin:28px 0 4px;color:#efd9a3}
+article{border-top:1px solid #4d8076;padding:18px 0}article h4{margin:0;font-size:19px;line-height:1.35}article p{margin:4px 0;font-size:16px;overflow-wrap:anywhere}
+.g24{display:inline-block;background:#efd9a3;color:#0d3b33;font-size:13px;font-weight:700;padding:1px 8px;margin-left:8px;vertical-align:2px}
+.hr{color:#c5e4dc}.ac{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.ac a{display:flex;align-items:center;min-height:46px;padding:0 14px;border:1px solid #a9ded3;color:#f4f0e6;text-decoration:none;font-size:16px}.ac a.t{background:#a9ded3;color:#0d3b33;font-weight:700}
+#more{width:100%;margin-top:18px}.no{padding:18px 0}.no a{color:#efd9a3}</style>
+<main id="find"><div class="w">
+<h1><span class="zh">找附近的诊所</span><span class="en">Find a clinic near you</span></h1>
+<div class="tb" role="tablist"><button id="kt" role="tab" aria-selected="true"><span class="zh">门诊看病</span><span class="en">See a doctor</span></button><button id="kp" role="tab" aria-selected="false"><span class="zh">投保体检</span><span class="en">Policy check-up</span></button></div>
+<p id="kn"></p>
+<label for="q"><span class="zh">输入地区、postcode 或诊所名字</span><span class="en">Area, postcode or clinic name</span></label>
+<input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Puchong / 47100 / 蕉赖">
+<div class="two"><div><label for="st"><span class="zh">州属</span><span class="en">State</span></label><select id="st"></select></div><div><label for="ar"><span class="zh">地区</span><span class="en">Area</span></label><select id="ar"></select></div></div>
+<div class="ch"><button id="geo" hidden aria-pressed="false"><span class="zh">离我最近</span><span class="en">Nearest to me</span></button><button id="h24" aria-pressed="false"><span class="zh">只看 24 小时</span><span class="en">24 hours only</span></button><button id="clr"><span class="zh">重新查</span><span class="en">Clear</span></button></div>
+<p id="sum" role="status"></p><div id="res"></div><button id="more" hidden></button>
+</div></main>
+<style>.s{background:var(--sand);color:#fffaf0;padding:48px 0}.s .b{background:#a9ded3;color:#0d3b33}ul{padding-left:22px;margin:12px 0 20px}li{padding:4px 0}</style>
+<section class="s"><div class="w">
+<h2><span class="zh">去之前先看</span><span class="en">Before you go</span></h2>
+<ul>
+<li><span class="zh">先打电话，确认有开门、还收 Great Eastern</span><span class="en">Call to confirm it is open and still accepts Great Eastern</span></li>
+<li><span class="zh">门诊要保单有门诊保障才可以用，不确定先问我</span><span class="en">Outpatient visits need a plan with outpatient cover. Ask me if unsure</span></li>
+<li><span class="zh">需要住院，请查 Panel Hospital，不是这份诊所名单</span><span class="en">For admission, check the Panel Hospital list, not this one</span></li>
+<li><span class="zh">有生命危险，直接打 999</span><span class="en">In an emergency, call 999</span></li>
+</ul>
+<a class="b" href="https://www.greateasternlife.com/my/en/customer-services/healthcare-services/healthcare-overview/locators-search-page.html" target="_blank" rel="noopener"><span class="zh">查医院：打开 GE 官方页面</span><span class="en">Hospitals: open the official GE page</span></a>
+</div></section>
+<style>footer{padding:56px 0 64px}footer a:not(.b){color:var(--gold);font-weight:700}.f{font-size:14px;margin-top:24px}</style>
+<footer><div class="w">
+<h2><span class="zh">保单、遗嘱<br>有疑问？问我</span><span class="en">Questions about your policy or will? Ask me</span></h2>
+<p>WhatsApp <a href="https://wa.me/60174923716" target="_blank" rel="noopener">017-492 3716</a><br>Instagram <a href="https://www.instagram.com/quintus_tang/" target="_blank" rel="noopener">@quintus_tang</a><br><span class="zh">Great Eastern 客服热线</span><span class="en">Great Eastern Careline</span> <a href="tel:1300130088">1300 1300 88</a></p>
+<p class="f"><span class="zh">这是 Quintus 的个人网页，不是 Great Eastern 官方网站。诊所资料来自 Great Eastern 官方名单（2026 年 12 月 1 日），之后可能有更改，以官方最新资料及您的保单合约为准。附近排序按 postcode 估算，postcode 位置资料来自 GeoNames（CC BY 4.0）。</span><span class="en">This is Quintus's personal page, not an official Great Eastern website. Clinic data is from the official Great Eastern lists dated 1 December 2026 and may have changed; official information and your policy contract prevail. Nearby order is estimated from postcodes, using GeoNames data (CC BY 4.0).</span></p>
+</div></footer>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let D=[],PC={},lang='zh',lim=15,me=null,o={k:'t',q:'',st:'',ar:'',h:0};
+try{Object.assign(o,JSON.parse(localStorage.getItem('gefind')||'{}'))}catch(e){}
+const T=(z,e)=>lang=='en'?e:z;
+const SZ={Johor:'柔佛',Kedah:'吉打',Kelantan:'吉兰丹','Kuala Lumpur':'吉隆坡',Labuan:'纳闽',Melaka:'马六甲','Negeri Sembilan':'森美兰',Pahang:'彭亨',Penang:'槟城',Perak:'霹雳',Perlis:'玻璃市',Putrajaya:'布城',Sabah:'沙巴',Sarawak:'砂拉越',Selangor:'雪兰莪',Terengganu:'登嘉楼'};
+const AL={'蕉赖':'cheras','蒲种':'puchong','八打灵再也':'petaling jaya','八打灵':'petaling jaya','梳邦再也':'subang jaya','梳邦':'subang','巴生':'klang','加影':'kajang','甲洞':'kepong','安邦':'ampang','新山':'johor bahru','怡保':'ipoh','槟城':'penang','槟岛':'penang','白沙罗':'damansara','旺沙玛朱':'wangsa maju','文良港':'setapak','士拉央':'selayang','万挠':'rawang','莎阿南':'shah alam','沙亚南':'shah alam','芙蓉':'seremban','马六甲':'melaka','关丹':'kuantan','亚庇':'kota kinabalu','古晋':'kuching','沙登':'seri kembangan','史里肯邦安':'seri kembangan','大山脚':'bukit mertajam','北海':'butterworth','亚罗士打':'alor setar','武吉加里尔':'bukit jalil','满家乐':'mont kiara','孟沙':'bangsar','吉隆坡':'kuala lumpur','雪兰莪':'selangor','柔佛':'johor','霹雳':'perak','森美兰':'negeri sembilan','彭亨':'pahang','吉打':'kedah','吉兰丹':'kelantan','登嘉楼':'terengganu','沙巴':'sabah','砂拉越':'sarawak','玻璃市':'perlis','双溪毛糯':'sungai buloh','黑风洞':'batu caves','万宜':'bangi','赛城':'cyberjaya','布城':'putrajaya','士毛月':'semenyih','峇六拜':'bayan lepas','峇株巴辖':'batu pahat','麻坡':'muar','居銮':'kluang','太平':'taiping','安顺':'teluk intan','诗巫':'sibu','美里':'miri','民都鲁':'bintulu','山打根':'sandakan','斗湖':'tawau','八打灵旧路':'old klang road',pj:'petaling jaya',kl:'kuala lumpur',jb:'johor bahru',kk:'kota kinabalu',subang2:'subang'};
+const nm=s=>s.toLowerCase().replace(/\bsg\.?(?=\s|[a-z])/g,'sungai ').replace(/\bbkt\b/g,'bukit').replace(/\btmn\b/g,'taman').replace(/\bjln\b/g,'jalan').replace(/telok/g,'teluk').replace(/tanjong/g,'tanjung').replace(/[^a-z0-9\u4e00-\u9fff]+/g,' ').trim();
+const km=(a,b)=>{const r=Math.PI/180;return 6371*Math.hypot((b[1]-a[1])*r*Math.cos((a[0]+b[0])/2*r),(b[0]-a[0])*r)};
+const pos=p=>{for(let n=5;n>2;n--){const v=Object.keys(PC).filter(x=>x.slice(0,n)==p.slice(0,n)).map(x=>PC[x]);if(v.length)return[v.reduce((a,b)=>a+b[0],0)/v.length,v.reduce((a,b)=>a+b[1],0)/v.length]}return null};
+const mid=a=>{const s=[...a].sort((x,y)=>x-y);return s[s.length>>1]};
+function find(){
+ const L=D.filter(r=>r.k==o.k&&(!o.h||r.h24));
+ const byd=(A,c)=>A.map(r=>[km(c,r.c),r]).sort((a,b)=>a[0]-b[0]);
+ if(me)return[{t:T('离您最近（估算）','Nearest to you (estimated)'),L:byd(L,me).slice(0,60).map(x=>x[1])}];
+ let q=o.q.trim().toLowerCase();
+ if(q){
+  if(/^\d{5}$/.test(q)){const a=L.filter(r=>r.pc==q),c=pos(q),b=c?byd(L.filter(r=>r.pc!=q),c).filter(x=>x[0]<20).slice(0,40).map(x=>x[1]):[];
+   return[{t:T('同一个 postcode ','Same postcode ')+q,L:a},{t:T('附近地区','Nearby areas'),L:b}]}
+  for(const k of Object.keys(AL).sort((a,b)=>b.length-a.length))if(/[a-z]/.test(k)?q==k:q.includes(k))q=q.replace(k,' '+AL[k]+' ');
+  const PP={'mont kiara':'50480','sri hartamas':'50480','klcc':'50450','bukit bintang':'55100','trx':'55188','damansara heights':'50490','bukit damansara':'50490','ttdi':'60000','mid valley':'59200','bangsar south':'59200','desa parkcity':'52200','brickfields':'50470','ara damansara':'47301','bandar sunway':'46150','sunway':'46150'}[nm(q)];
+  const w=nm(q).split(' ').filter(Boolean),a=w.length?L.filter(r=>w.every(x=>r.x.includes(x))):[];
+  const pl=nm(q),inA=r=>nm(r.a2).includes(pl)?0:1;a.sort((x,y)=>inA(x)-inA(y)||x.n.localeCompare(y.n));
+  if(PP&&a.length<3){const c=pos(PP),S=new Set(a);return[{t:'',L:a},{t:T('附近地区','Nearby areas'),L:byd(L.filter(r=>!S.has(r)),c).slice(0,30).map(x=>x[1])}]}
+  let b=[];if(a.length&&a.length<25){const c=[mid(a.map(r=>r.c[0])),mid(a.map(r=>r.c[1]))],S=new Set(a);if(a.every(r=>km(c,r.c)<25))b=byd(L.filter(r=>!S.has(r)),c).filter(x=>x[0]<15).slice(0,20).map(x=>x[1])}
+  return[{t:'',L:a},{t:T('附近地区','Nearby areas'),L:b}]}
+ return[{t:'',L:L.filter(r=>(!o.st||r.s==o.st)&&(!o.ar||r.a2==o.ar))}]}
+const card=r=>{const g=encodeURIComponent(r.n+', '+r.a),ph=r.p.split('/').map(x=>x.replace(/\(.*?\)/g,'').trim()).filter(Boolean);
+ return `<article><h4>${esc(r.n)}${r.h24?`<span class="g24">${T('24 小时','24 hours')}</span>`:''}</h4><p>${esc(r.a)}</p>${r.hr.length?`<p class="hr">${r.hr.map(esc).join('<br>')}</p>`:''}<div class="ac">${ph.map(x=>{const d=x.replace(/\D/g,'');return d.length>8&&d[0]=='0'?`<a class="t" href="tel:+6${d}">${T('打电话 ','Call ')}${esc(x)}</a>`:`<span>${esc(x)}</span>`}).join('')}<a href="https://waze.com/ul?q=${g}&navigate=yes" target="_blank" rel="noopener">Waze</a><a href="https://www.google.com/maps/search/?api=1&query=${g}" target="_blank" rel="noopener" aria-label="Google Maps">Maps</a></div></article>`};
+function sel(){const L=D.filter(r=>r.k==o.k),c={},a={};L.forEach(r=>{c[r.s]=(c[r.s]||0)+1;if(r.s==o.st)a[r.a2]=(a[r.a2]||0)+1});
+ $('st').innerHTML=`<option value="">${T('全部','All')}</option>`+Object.keys(c).sort().map(s=>`<option value="${esc(s)}">${esc(T(SZ[s]+' '+s,s))} (${c[s]})</option>`).join('');$('st').value=o.st;
+ if(o.ar&&!a[o.ar])o.ar='';
+ $('ar').innerHTML=`<option value="">${o.st?T('全部','All'):T('先选州属','State first')}</option>`+Object.keys(a).sort().map(s=>`<option value="${esc(s)}">${esc(s)} (${a[s]})</option>`).join('');$('ar').value=o.ar;$('ar').disabled=!o.st}
+function draw(){
+ $('kt').setAttribute('aria-selected',o.k=='t');$('kp').setAttribute('aria-selected',o.k=='p');$('h24').setAttribute('aria-pressed',!!o.h);$('geo').setAttribute('aria-pressed',!!me);
+ $('kn').textContent=o.k=='t'?T('The Great Journey Clinic：平时看病去这一类，保单要有门诊保障。','The Great Journey Clinic: for everyday treatment, if your plan covers outpatient visits.'):T('Panel Clinic：只做投保、更改保单或复效的体检。去之前先跟我约。','Panel Clinic: check-ups for new policies, policy changes or reinstatement only. Arrange with me first.');
+ if(!D.length)return;sel();
+ try{localStorage.setItem('gefind',JSON.stringify(o))}catch(e){}
+ if(!me&&!o.q.trim()&&!o.st){$('sum').textContent=T('选州属或输入地区，就会列出诊所。','Choose a state or type an area to list clinics.');$('res').innerHTML='';$('more').hidden=true;return}
+ const G=find(),n=G.reduce((a,g)=>a+g.L.length,0),n0=G[0].L.length;
+ $('sum').textContent=n?(G[1]&&!n0?T(`附近有 ${n} 家`,`${n} nearby`):G[1]?T(`找到 ${n0} 家`,`${n0} found`)+(G[1].L.length?T(`，另有附近 ${G[1].L.length} 家`,`, plus ${G[1].L.length} nearby`):''):T(`找到 ${n} 家`,`${n} found`)):'';
+ let left=lim,h='';for(const g of G){const p=g.L.slice(0,left);left-=p.length;if(p.length)h+=(g.t?`<h3>${esc(g.t)}</h3>`:'')+p.map(card).join('')}
+ $('res').innerHTML=n?h:`<div class="no">${T('没有找到。试试只输入地区名，例如 Cheras，或者','Nothing found. Try just an area name, such as Cheras, or ')}<a href="https://wa.me/60174923716" target="_blank" rel="noopener">${T('WhatsApp 问我','WhatsApp me')}</a></div>`;
+ $('more').hidden=n<=lim;$('more').textContent=T(`显示更多（还有 ${n-lim} 家）`,`Show more (${n-lim} left)`)}
+const go=f=>{f();lim=15;draw()};
+$('kt').onclick=()=>go(()=>o.k='t');$('kp').onclick=()=>go(()=>o.k='p');
+$('q').value=o.q;$('q').oninput=()=>go(()=>{o.q=$('q').value;me=null;if(o.q.trim())o.st=o.ar=''});$('q').onkeydown=e=>{if(e.key=='Enter')$('q').blur()};
+$('st').onchange=()=>go(()=>{o.st=$('st').value;o.ar='';o.q=$('q').value='';me=null});$('ar').onchange=()=>go(()=>o.ar=$('ar').value);
+$('h24').onclick=()=>go(()=>o.h=o.h?0:1);$('clr').onclick=()=>go(()=>{Object.assign(o,{q:'',st:'',ar:'',h:0});me=null;$('q').value=''});
+$('more').onclick=()=>{lim+=20;draw()};
+if(self.top===self&&navigator.geolocation&&isSecureContext){$('geo').hidden=false;$('geo').onclick=()=>{$('sum').textContent=T('正在找您的位置…','Finding your location…');navigator.geolocation.getCurrentPosition(p=>go(()=>{me=[p.coords.latitude,p.coords.longitude];o.q=$('q').value='';o.st=o.ar=''}),()=>{$('sum').textContent=T('读不到位置，请输入地区或 postcode。','Location unavailable. Type an area or postcode.')},{timeout:10000})}}
+const s=l=>{lang=l;document.documentElement.lang=l=='en'?'en':'zh-Hans';for(const i of['zh','en'])$(i).setAttribute('aria-pressed',i==l);draw()};$('zh').onclick=()=>s('zh');$('en').onclick=()=>s('en');
+$('sum').textContent='正在载入诊所名单…';draw();
+Promise.all(['clinics.json','postcodes.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([c,p])=>{
+ PC=Object.fromEntries(p.map(x=>[x[0],[x[1],x[2]]]));
+ D=c.map(r=>({k:r[0],s:r[1],a2:r[2],n:r[3],a:r[4],p:r[5],hr:r[6],h24:r[7],c:[r[8],r[9]],pc:(r[4].match(/\b\d{5}\b/g)||['']).pop(),x:nm(r[3]+' '+r[4]+' '+r[2]+' '+r[1])}));draw();
+}).catch(()=>{$('sum').textContent=T('名单载入失败，请重新打开网页，或 WhatsApp 问我。','Could not load the list. Reopen the page or WhatsApp me.')});
+addEventListener('claude:export',e=>e.detail.setRows('#res',D.map(r=>({类别:r.k=='t'?'The Great Journey Clinic':'Panel Clinic',州属:r.s,地区:r.a2,诊所:r.n,地址:r.a,电话:r.p,营业时间:r.hr.join('; ')}))));
+}</script>
+</body></html>
