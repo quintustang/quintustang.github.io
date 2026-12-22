@@ -25,13 +25,13 @@ html[lang=en] .zh,html:not([lang=en]) .en{display:none}
 <div class="l"><button id="zh" aria-pressed="true">中文</button><button id="en" aria-pressed="false">English</button></div>
 <img src="poster.jpg" width="1080" height="1780" alt="Great Eastern、Finex &amp; Co Legacy Advisory 与 MSIG 标志。Quintus，Legacy Planner，保险与遗嘱规划。人寿与医疗：人寿保险、医疗卡、严重疾病保障、保障缺口分析。遗嘱：立遗嘱、遗嘱检视与更新、受益人安排、孩子监护人安排。一般保险：汽车保险、房屋保险、旅游保险、个人意外保险（MSIG）。服务：诊所与医院查询、保单检视、受益人更新、资产清单整理。WhatsApp 017-492 3716，Instagram @quintus_tang">
 <a class="b" href="https://wa.me/60174923716?text=Hi%20Quintus%EF%BC%8C%E6%88%91%E6%83%B3%E8%AF%A2%E9%97%AE" target="_blank" rel="noopener"><span class="zh">WhatsApp 联系 Quintus</span><span class="en">WhatsApp Quintus</span></a>
-<a class="b o" href="#find"><span class="zh">找附近的诊所</span><span class="en">Find a clinic near you</span></a>
+<a class="b o" href="#find"><span class="zh">找附近的诊所或医院</span><span class="en">Find a clinic or hospital</span></a>
 </div></header>
 <style>main{padding:48px 0 56px;background:#0d3b33;color:#f4f0e6}
 .tb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin:24px 0 10px}
-.tb button,.ch button,#more{font:inherit;min-height:52px;border:2px solid #a9ded3;background:none;color:#f4f0e6;cursor:pointer;padding:8px 10px}
-.tb button[aria-selected=true],.ch button[aria-pressed=true]{background:#a9ded3;color:#0d3b33;font-weight:700}
-main label{display:block;margin:16px 0 6px;font-size:16px}
+.tb{gap:12px}.tb button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:start;padding:16px 14px!important}.tb b{font-size:34px;line-height:1.15}.tb small{font-size:14px;line-height:1.3}.ask{font-size:16px}.ask a,#kn a{color:#efd9a3;font-weight:700}#kn ul{margin:20px 0 4px}.tb button,.ch button,#more{font:inherit;min-height:52px;border:2px solid #a9ded3;background:none;color:#f4f0e6;cursor:pointer;padding:8px 10px}
+.tb button[aria-pressed=true],.ch button[aria-pressed=true]{background:#a9ded3;color:#0d3b33}
+[hidden]{display:none!important}main a#hp{background:#a9ded3;color:#0d3b33;margin-top:22px}main label{display:block;margin:16px 0 6px;font-size:16px}
 main input,main select{width:100%;height:54px;font:inherit;font-size:17px;border:0;border-radius:0;padding:0 14px;background:#fffdf7;color:#0d3b33}
 main :focus-visible{outline:3px solid #efd9a3;outline-offset:2px}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
@@ -42,23 +42,26 @@ article{border-top:1px solid #4d8076;padding:18px 0}article h4{margin:0;font-siz
 .km{display:inline-block;background:#a9ded3;color:#0d3b33;font-size:14px;font-weight:700;padding:1px 8px;margin-left:8px;vertical-align:2px;white-space:nowrap}.g24{white-space:nowrap}#fr{font-size:15px;margin:0 0 8px;color:#c5e4dc}.hr{color:#c5e4dc}.ac{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.ac a{display:flex;align-items:center;min-height:46px;padding:0 14px;border:1px solid #a9ded3;color:#f4f0e6;text-decoration:none;font-size:16px}.ac a.t{background:#a9ded3;color:#0d3b33;font-weight:700}
 #more{width:100%;margin-top:18px}.no{padding:18px 0}.no a{color:#efd9a3}</style>
 <main id="find"><div class="w">
-<h1><span class="zh">找附近的诊所</span><span class="en">Find a clinic near you</span></h1>
-<div class="tb" role="tablist"><button id="kt" role="tab" aria-selected="true"><span class="zh">门诊看病</span><span class="en">See a doctor</span></button><button id="kp" role="tab" aria-selected="false"><span class="zh">投保体检</span><span class="en">Policy check-up</span></button></div>
-<p id="kn"></p>
+<h1><span class="zh">您有买<br>GREAT MediValue 吗？</span><span class="en">Do you have GREAT MediValue?</span></h1>
+<div class="tb"><button id="kt" aria-pressed="false"><b><span class="zh">有</span><span class="en">Yes</span></b><span class="zh">先去诊所</span><span class="en">Go to a clinic first</span><small>The Great Journey Clinic</small></button><button id="kh" aria-pressed="false"><b><span class="zh">没有</span><span class="en">No</span></b><span class="zh">住院找医院</span><span class="en">Hospital for admission</span><small>Panel Hospital</small></button></div>
+<p class="ask"><span class="zh">不知道自己买了什么？<a href="https://wa.me/60174923716?text=Hi%20Quintus%EF%BC%8C%E8%AF%B7%E5%B8%AE%E6%88%91%E7%9C%8B%E6%88%91%E6%9C%89%E6%B2%A1%E6%9C%89%20GREAT%20MediValue" target="_blank" rel="noopener">WhatsApp 我帮您看</a></span><span class="en">Not sure what you have? <a href="https://wa.me/60174923716?text=Hi%20Quintus%2C%20please%20check%20if%20I%20have%20GREAT%20MediValue" target="_blank" rel="noopener">WhatsApp me to check</a></span></p>
+<div id="kn"></div>
+<a id="hp" class="b" hidden href="https://www.greateasternlife.com/my/en/customer-services/healthcare-services/healthcare-overview/locators-search-page.html" target="_blank" rel="noopener"><span class="zh">打开 GE 官方医院名单</span><span class="en">Open the official GE hospital list</span></a>
+<div id="fd" hidden>
 <label for="q"><span class="zh">输入地区、postcode 或诊所名字</span><span class="en">Area, postcode or clinic name</span></label>
 <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Puchong / 47100 / 蕉赖">
 <div class="two"><div><label for="st"><span class="zh">州属</span><span class="en">State</span></label><select id="st"></select></div><div><label for="ar"><span class="zh">地区</span><span class="en">Area</span></label><select id="ar"></select></div></div>
 <div class="ch"><button id="geo" hidden aria-pressed="false"><span class="zh">离我最近</span><span class="en">Nearest to me</span></button><button id="h24" aria-pressed="false"><span class="zh">只看 24 小时</span><span class="en">24 hours only</span></button><button id="clr"><span class="zh">重新查</span><span class="en">Clear</span></button></div>
-<p id="sum" role="status"></p><p id="fr"></p><div id="res"></div><button id="more" hidden></button>
+<p id="sum" role="status"></p><p id="fr"></p><div id="res"></div><button id="more" hidden></button></div>
 </div></main>
 <style>.s{background:var(--sand);color:#fffaf0;padding:48px 0}.s .b{background:#a9ded3;color:#0d3b33}ul{padding-left:22px;margin:12px 0 20px}li{padding:4px 0}</style>
 <section class="s"><div class="w">
 <h2><span class="zh">去之前先看</span><span class="en">Before you go</span></h2>
 <ul>
+<li><span class="zh">紧急情况不用分，直接去最近的医院或打 999</span><span class="en">In an emergency, go straight to the nearest hospital or call 999</span></li>
+<li><span class="zh">带身份证和医疗卡</span><span class="en">Bring your IC and medical card</span></li>
 <li><span class="zh">先打电话，确认有开门、还收 Great Eastern</span><span class="en">Call to confirm it is open and still accepts Great Eastern</span></li>
-<li><span class="zh">门诊要保单有门诊保障才可以用，不确定先问我</span><span class="en">Outpatient visits need a plan with outpatient cover. Ask me if unsure</span></li>
-<li><span class="zh">需要住院，请查 Panel Hospital，不是这份诊所名单</span><span class="en">For admission, check the Panel Hospital list, not this one</span></li>
-<li><span class="zh">有生命危险，直接打 999</span><span class="en">In an emergency, call 999</span></li>
+<li><span class="zh">能赔多少以您的保单为准，不确定先问我</span><span class="en">What is covered depends on your policy. Ask me if unsure</span></li>
 </ul>
 <a class="b" href="https://www.greateasternlife.com/my/en/customer-services/healthcare-services/healthcare-overview/locators-search-page.html" target="_blank" rel="noopener"><span class="zh">查医院：打开 GE 官方页面</span><span class="en">Hospitals: open the official GE page</span></a>
 </div></section>
@@ -70,8 +73,9 @@ article{border-top:1px solid #4d8076;padding:18px 0}article h4{margin:0;font-siz
 </div></footer>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-let D=[],PC={},PL={},from=null,lang='zh',lim=15,me=null,o={k:'t',q:'',st:'',ar:'',h:0};
+let D=[],PC={},PL={},from=null,lang='zh',lim=15,me=null,o={k:'',q:'',st:'',ar:'',h:0};
 try{Object.assign(o,JSON.parse(localStorage.getItem('gefind')||'{}'))}catch(e){}
+if(o.k=='p')o.k='';
 const T=(z,e)=>lang=='en'?e:z;
 const SZ={Johor:'柔佛',Kedah:'吉打',Kelantan:'吉兰丹','Kuala Lumpur':'吉隆坡',Labuan:'纳闽',Melaka:'马六甲','Negeri Sembilan':'森美兰',Pahang:'彭亨',Penang:'槟城',Perak:'霹雳',Perlis:'玻璃市',Putrajaya:'布城',Sabah:'沙巴',Sarawak:'砂拉越',Selangor:'雪兰莪',Terengganu:'登嘉楼'};
 const AL={'蕉赖':'cheras','蒲种':'puchong','八打灵再也':'petaling jaya','八打灵':'petaling jaya','梳邦再也':'subang jaya','梳邦':'subang','巴生':'klang','加影':'kajang','甲洞':'kepong','安邦':'ampang','新山':'johor bahru','怡保':'ipoh','槟城':'penang','槟岛':'penang','白沙罗':'damansara','旺沙玛朱':'wangsa maju','文良港':'setapak','士拉央':'selayang','万挠':'rawang','莎阿南':'shah alam','沙亚南':'shah alam','芙蓉':'seremban','马六甲':'melaka','关丹':'kuantan','亚庇':'kota kinabalu','古晋':'kuching','沙登':'seri kembangan','史里肯邦安':'seri kembangan','大山脚':'bukit mertajam','北海':'butterworth','亚罗士打':'alor setar','武吉加里尔':'bukit jalil','满家乐':'mont kiara','孟沙':'bangsar','吉隆坡':'kuala lumpur','雪兰莪':'selangor','柔佛':'johor','霹雳':'perak','森美兰':'negeri sembilan','彭亨':'pahang','吉打':'kedah','吉兰丹':'kelantan','登嘉楼':'terengganu','沙巴':'sabah','砂拉越':'sarawak','玻璃市':'perlis','双溪毛糯':'sungai buloh','黑风洞':'batu caves','万宜':'bangi','赛城':'cyberjaya','布城':'putrajaya','士毛月':'semenyih','峇六拜':'bayan lepas','峇株巴辖':'batu pahat','麻坡':'muar','居銮':'kluang','太平':'taiping','安顺':'teluk intan','诗巫':'sibu','美里':'miri','民都鲁':'bintulu','山打根':'sandakan','斗湖':'tawau','八打灵旧路':'old klang road',pj:'petaling jaya',kl:'kuala lumpur',jb:'johor bahru',kk:'kota kinabalu',subang2:'subang'};
@@ -110,8 +114,13 @@ function sel(){const L=D.filter(r=>r.k==o.k),c={},a={};L.forEach(r=>{c[r.s]=(c[r
  if(o.ar&&!a[o.ar])o.ar='';
  $('ar').innerHTML=`<option value="">${o.st?T('全部','All'):T('先选州属','State first')}</option>`+Object.keys(a).sort().map(s=>`<option value="${esc(s)}">${esc(s)} (${a[s]})</option>`).join('');$('ar').value=o.ar;$('ar').disabled=!o.st}
 function draw(){
- $('kt').setAttribute('aria-selected',o.k=='t');$('kp').setAttribute('aria-selected',o.k=='p');$('h24').setAttribute('aria-pressed',!!o.h);$('geo').setAttribute('aria-pressed',!!me);
- $('kn').textContent=o.k=='t'?T('The Great Journey Clinic：平时看病去这一类，保单要有门诊保障。','The Great Journey Clinic: for everyday treatment, if your plan covers outpatient visits.'):T('Panel Clinic：只做投保、更改保单或复效的体检。去之前先跟我约。','Panel Clinic: check-ups for new policies, policy changes or reinstatement only. Arrange with me first.');
+ $('kt').setAttribute('aria-pressed',o.k=='t');$('kh').setAttribute('aria-pressed',o.k=='h');$('h24').setAttribute('aria-pressed',!!o.h);$('geo').setAttribute('aria-pressed',!!me);
+ const li=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>',hasH=D.some(r=>r.k=='h');
+ $('kn').innerHTML=o.k=='t'?li([T('不舒服，先去下面这类诊所看','If unwell, see one of the clinics below first'),T('需要住院时，请诊所医生写转介信，再去医院。没有转介，您可能要自己多付一部分','If you need admission, get a referral from the clinic before going to hospital. Without one you may pay a bigger share'),T('门诊只保指定的疾病，您也要付一小部分费用，以保单为准','Outpatient cover is for listed conditions only and you pay a small share. Your policy prevails')])
+ :o.k=='h'?li([T('需要住院或手术，选 Panel Hospital','For admission or surgery, choose a Panel Hospital'),T('去之前打给医院，问要不要押金、您的专科医生是不是 panel','Call ahead to ask about the deposit and whether your specialist is on the panel'),T('平时看诊所，一般医疗卡不赔。如果您的计划有门诊保障，请先问我','Ordinary clinic visits are usually not covered. If your plan includes outpatient cover, ask me first')].concat(hasH?[]:[T('打开后，在 Provider type 选 Panel Hospital，或往下滑下载 PDF','On the page, set Provider type to Panel Hospital, or scroll down for the PDF')])):'';
+ $('hp').hidden=!(o.k=='h'&&!hasH);$('fd').hidden=!o.k||(o.k=='h'&&!hasH);
+ try{localStorage.setItem('gefind',JSON.stringify(o))}catch(e){}
+ if(!o.k)return;
  if(!D.length)return;sel();
  try{localStorage.setItem('gefind',JSON.stringify(o))}catch(e){}
  if(!me&&!o.q.trim()&&!o.st){$('sum').textContent=T('选州属或输入地区，就会列出诊所。','Choose a state or type an area to list clinics.');$('res').innerHTML=$('fr').textContent='';$('more').hidden=true;return}
@@ -122,7 +131,7 @@ function draw(){
  $('res').innerHTML=n?h:`<div class="no">${T('没有找到。试试只输入地区名，例如 Cheras，或者','Nothing found. Try just an area name, such as Cheras, or ')}<a href="https://wa.me/60174923716" target="_blank" rel="noopener">${T('WhatsApp 问我','WhatsApp me')}</a></div>`;
  $('more').hidden=n<=lim;$('more').textContent=T(`显示更多（还有 ${n-lim} 家）`,`Show more (${n-lim} left)`)}
 const go=f=>{f();lim=15;draw()};
-$('kt').onclick=()=>go(()=>o.k='t');$('kp').onclick=()=>go(()=>o.k='p');
+$('kt').onclick=()=>go(()=>o.k='t');$('kh').onclick=()=>go(()=>o.k='h');
 $('q').value=o.q;$('q').oninput=()=>go(()=>{o.q=$('q').value;me=null;if(o.q.trim())o.st=o.ar=''});$('q').onkeydown=e=>{if(e.key=='Enter')$('q').blur()};
 $('st').onchange=()=>go(()=>{o.st=$('st').value;o.ar='';o.q=$('q').value='';me=null});$('ar').onchange=()=>go(()=>o.ar=$('ar').value);
 $('h24').onclick=()=>go(()=>o.h=o.h?0:1);$('clr').onclick=()=>go(()=>{Object.assign(o,{q:'',st:'',ar:'',h:0});me=null;$('q').value=''});
@@ -135,6 +144,6 @@ Promise.all(['clinics.json','postcodes.json','places.json'].map(u=>fetch(u).then
  PC=Object.fromEntries(p.map(x=>[x[0],[x[1],x[2]]]));
  D=c.map(r=>({k:r[0],s:r[1],a2:r[2],n:r[3],a:r[4],p:r[5],hr:r[6],h24:r[7],c:[r[8],r[9]],pc:(r[4].match(/\b\d{5}\b/g)||['']).pop(),x:nm(r[3]+' '+r[4]+' '+r[2]+' '+r[1])}));draw();
 }).catch(()=>{$('sum').textContent=T('名单载入失败，请重新打开网页，或 WhatsApp 问我。','Could not load the list. Reopen the page or WhatsApp me.')});
-addEventListener('claude:export',e=>e.detail.setRows('#res',D.map(r=>({类别:r.k=='t'?'The Great Journey Clinic':'Panel Clinic',州属:r.s,地区:r.a2,诊所:r.n,地址:r.a,电话:r.p,营业时间:r.hr.join('; ')}))));
+addEventListener('claude:export',e=>e.detail.setRows('#res',D.map(r=>({类别:r.k=='t'?'The Great Journey Clinic':'Panel Hospital',州属:r.s,地区:r.a2,诊所:r.n,地址:r.a,电话:r.p,营业时间:r.hr.join('; ')}))));
 }</script>
 </body></html>
