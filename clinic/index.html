@@ -39,7 +39,7 @@ main :focus-visible{outline:3px solid #efd9a3;outline-offset:2px}
 #sum{margin:26px 0 6px;font-weight:700}#res h3{font-size:16px;margin:28px 0 4px;color:#efd9a3}
 article{border-top:1px solid #4d8076;padding:18px 0}article h4{margin:0;font-size:19px;line-height:1.35}article p{margin:4px 0;font-size:16px;overflow-wrap:anywhere}
 .g24{display:inline-block;background:#efd9a3;color:#0d3b33;font-size:13px;font-weight:700;padding:1px 8px;margin-left:8px;vertical-align:2px}
-.km{display:inline-block;background:#a9ded3;color:#0d3b33;font-size:14px;font-weight:700;padding:1px 8px;margin-left:8px;vertical-align:2px;white-space:nowrap}.g24{white-space:nowrap}#fr{font-size:15px;margin:0 0 8px;color:#c5e4dc}.hr{color:#c5e4dc}.ac{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.ac a{display:flex;align-items:center;min-height:46px;padding:0 14px;border:1px solid #a9ded3;color:#f4f0e6;text-decoration:none;font-size:16px}.ac a.t{background:#a9ded3;color:#0d3b33;font-weight:700}
+.km{display:inline-block;background:#a9ded3;color:#0d3b33;font-size:14px;font-weight:700;padding:1px 8px;margin-left:8px;vertical-align:2px;white-space:nowrap}.g24{white-space:nowrap}main #calc{width:100%;border:0;background:#efd9a3;color:#0d3b33;font-family:inherit;cursor:pointer;margin:14px 0 4px}#calc:disabled{opacity:.75}#cs{font-size:15px;margin:6px 0;color:#c5e4dc}#cs:empty{display:none}.top1{background:#efd9a3}#fr{font-size:15px;margin:0 0 8px;color:#c5e4dc}.hr{color:#c5e4dc}.ac{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.ac a{display:flex;align-items:center;min-height:46px;padding:0 14px;border:1px solid #a9ded3;color:#f4f0e6;text-decoration:none;font-size:16px}.ac a.t{background:#a9ded3;color:#0d3b33;font-weight:700}
 #more{width:100%;margin-top:18px}.no{padding:18px 0}.no a{color:#efd9a3}</style>
 <main id="find"><div class="w">
 <h1><span class="zh">您有买<br>GREAT MediValue 吗？</span><span class="en">Do you have GREAT MediValue?</span></h1>
@@ -52,7 +52,7 @@ article{border-top:1px solid #4d8076;padding:18px 0}article h4{margin:0;font-siz
 <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Puchong / 47100 / 蕉赖">
 <div class="two"><div><label for="st"><span class="zh">州属</span><span class="en">State</span></label><select id="st"></select></div><div><label for="ar"><span class="zh">地区</span><span class="en">Area</span></label><select id="ar"></select></div></div>
 <div class="ch"><button id="geo" hidden aria-pressed="false"><span class="zh">离我最近</span><span class="en">Nearest to me</span></button><button id="h24" aria-pressed="false"><span class="zh">只看 24 小时</span><span class="en">24 hours only</span></button><button id="clr"><span class="zh">重新查</span><span class="en">Clear</span></button></div>
-<p id="sum" role="status"></p><p id="fr"></p><div id="res"></div><button id="more" hidden></button></div>
+<p id="sum" role="status"></p><p id="fr"></p><button id="calc" class="b" type="button" hidden></button><p id="cs" role="status"></p><div id="res"></div><button id="more" hidden></button></div>
 </div></main>
 <style>.s{background:var(--sand);color:#fffaf0;padding:48px 0}.s .b{background:#a9ded3;color:#0d3b33}ul{padding-left:22px;margin:12px 0 20px}li{padding:4px 0}</style>
 <section class="s"><div class="w">
@@ -69,7 +69,7 @@ article{border-top:1px solid #4d8076;padding:18px 0}article h4{margin:0;font-siz
 <footer><div class="w">
 <h2><span class="zh">保单、遗嘱<br>有疑问？问我</span><span class="en">Questions about your policy or will? Ask me</span></h2>
 <p>WhatsApp <a href="https://wa.me/60174923716" target="_blank" rel="noopener">017-492 3716</a><br>Instagram <a href="https://www.instagram.com/quintus_tang/" target="_blank" rel="noopener">@quintus_tang</a><br><span class="zh">Great Eastern 客服热线</span><span class="en">Great Eastern Careline</span> <a href="tel:1300130088">1300 1300 88</a></p>
-<p class="f"><span class="zh">这是 Quintus 的个人网页，不是 Great Eastern 官方网站。诊所和医院资料来自 Great Eastern 官方名单（诊所 2026 年 12 月 1 日，医院 2026 年 9 月 15 日），之后可能有更改，以官方最新资料及您的保单合约为准。距离按 postcode 和地区位置估算，资料来自 GeoNames（CC BY 4.0，有修正）。</span><span class="en">This is Quintus's personal page, not an official Great Eastern website. Data is from the official Great Eastern lists (clinics 1 December 2026, hospitals 15 September 2026) and may have changed; official information and your policy contract prevail. Distances are estimated from postcode and area positions, using adjusted GeoNames data (CC BY 4.0).</span></p>
+<p class="f"><span class="zh">这是 Quintus 的个人网页，不是 Great Eastern 官方网站。诊所和医院资料来自 Great Eastern 官方名单（诊所 2026 年 12 月 1 日，医院 2026 年 9 月 15 日），之后可能有更改，以官方最新资料及您的保单合约为准。距离按 postcode 和地区位置估算，资料来自 GeoNames（CC BY 4.0，有修正）；按“算出哪家最近”时，会把诊所地址或您输入的地名送去 OpenStreetMap 查位置（© OpenStreetMap contributors），不会送出您的定位。</span><span class="en">This is Quintus's personal page, not an official Great Eastern website. Data is from the official Great Eastern lists (clinics 1 December 2026, hospitals 15 September 2026) and may have changed; official information and your policy contract prevail. Distances are estimated from postcode and area positions, using adjusted GeoNames data (CC BY 4.0). "Work out which is nearest" sends clinic addresses or the place you typed to OpenStreetMap (© OpenStreetMap contributors), never your location.</span></p>
 </div></footer>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -83,12 +83,49 @@ const nm=s=>s.toLowerCase().replace(/\bsg\.?(?=\s|[a-z])/g,'sungai ').replace(/\
 const km=(a,b)=>{const r=Math.PI/180;return 6371*Math.hypot((b[1]-a[1])*r*Math.cos((a[0]+b[0])/2*r),(b[0]-a[0])*r)};
 const pos=p=>{for(let n=5;n>2;n--){const v=Object.keys(PC).filter(x=>x.slice(0,n)==p.slice(0,n)).map(x=>PC[x]);if(v.length)return[v.reduce((a,b)=>a+b[0],0)/v.length,v.reduce((a,b)=>a+b[1],0)/v.length]}return null};
 const mid=a=>{const s=[...a].sort((x,y)=>x-y);return s[s.length>>1]};
+// ---- street lookup (OpenStreetMap), only when the visitor presses the button ----
+let calc=false,busy=0,GC={};try{GC=JSON.parse(localStorage.getItem('gegeo')||'{}')}catch(e){}
+const gk=r=>r.n+'|'+r.pc,gp=r=>{const v=GC[gk(r)];return v&&v.length?v:null},pd=(c,r)=>km(c,gp(r)||r.c);
+const STOP=/^(taman|tmn|bandar|bdr|bdar|kampung|kg|seksyen|section|sek|pusat|off|batu|desa|medan|wisma|kompleks|plaza|kawasan|fasa|phase|blok|block|wilayah|wp|kuala|selangor|johor|pulau|near|the|and|\d{5})$/i;
+const street=a=>{const m=a.match(/\b(jalan|jln|lorong|lrg|lebuh|lbh|persiaran|psn|lengkok|lengkongan|solok|leboh)\b\.?\s+([^,()]+)/i);if(!m)return'';
+ const w=[];for(const t of m[2].trim().split(/\s+/)){if(w.length&&STOP.test(t.replace(/[.;]/g,''))||w.length>4)break;w.push(t.replace(/[.;]+$/,''));if(/\d+[a-z]?\/\d+/i.test(t)||(/^\d+[a-z]?$/i.test(t)&&w.length>1))break}
+ const k={jln:'Jalan',lrg:'Lorong',lbh:'Lebuh',leboh:'Lebuh',psn:'Persiaran'}[m[1].toLowerCase()]||m[1];return w.length?k+' '+w.join(' '):''};
+const estate=a=>{const m=a.match(/\b(taman|tmn)\b\.?\s+([^,()\d]+)/i);return m?'Taman '+m[2].trim().split(/\s+/).slice(0,3).join(' '):''};
+const wait=ms=>new Promise(z=>setTimeout(z,ms));let lastQ=0,alt=false;
+async function osm(q,c,R){ // → [{lat,lon,text}] inside a box of R km around c
+ const w=lastQ+1100-Date.now();if(w>0)await wait(w);lastQ=Date.now();
+ const get=async u=>{const a=new AbortController(),t=setTimeout(()=>a.abort(),9000);try{const x=await fetch(u,{signal:a.signal});if(!x.ok)throw 0;return await x.json()}finally{clearTimeout(t)}};
+ const d=R/111,b=c&&[c[1]-d,c[0]-d,c[1]+d,c[0]+d].map(x=>x.toFixed(4)),e=encodeURIComponent(q);
+ if(!alt)try{return(await get(`https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=my&limit=${b?20:3}&dedupe=0&accept-language=en&q=${e}`+(b?`&viewbox=${b}&bounded=1`:''))).map(x=>({lat:+x.lat,lon:+x.lon,text:x.display_name}))}catch(z){alt=true}
+ return(await get(`https://photon.komoot.io/api/?limit=20&q=${e}`+(b?`&bbox=${b}`:'&bbox=99.5,0.8,119.4,7.5'))).features.map(x=>{const o=x.properties;return{lat:x.geometry.coordinates[1],lon:x.geometry.coordinates[0],text:[o.name,o.street,o.district,o.locality,o.city,o.state].filter(Boolean).join(', ')}})}
+const key=s=>nm(s).replace(/ /g,''),avg=L=>[+(L.reduce((a,x)=>a+x.lat,0)/L.length).toFixed(4),+(L.reduce((a,x)=>a+x.lon,0)/L.length).toFixed(4)],wide=L=>L.some(x=>L.some(y=>km([x.lat,x.lon],[y.lat,y.lon])>1.2));
+async function place(r){
+ const st=street(r.a),es=estate(r.a),ok=(L,want)=>L.filter(x=>key(x.text.split(',')[0])==key(want));
+ if(st){let L=ok(await osm(st,r.c,9),st);if(L.length>1){const A=nm(r.a),s=x=>nm(x.text).split(' ').filter(t=>t.length>3&&!['jalan','taman','malaysia','selangor'].includes(t)&&A.includes(t)).length,m=Math.max(...L.map(s)),B=L.filter(x=>s(x)==m);
+   L=wide(B)?[]:B}
+  if(L.length)return avg(L)}
+ if(es){const L=ok(await osm(es,r.c,9),es);if(L.length&&!wide(L))return[...avg(L),1]}
+ return 0}
+async function runCalc(){
+ const my=++busy,sv=()=>{try{localStorage.setItem('gegeo',JSON.stringify(GC))}catch(e){}};calc=true;$('calc').disabled=true;
+ const flat=find().flatMap(g=>g.L),todo=flat.filter(r=>GC[gk(r)]===undefined).slice(0,12);let n=0,bad=0;
+ for(const x of todo){if(my!=busy)return;$('cs').textContent=T(`正在查第 ${++n} / ${todo.length} 家的位置…`,`Looking up ${n} of ${todo.length}…`);
+  try{GC[gk(x)]=await place(x);bad=0}catch(e){if(++bad>1)break}}
+ if(my!=busy)return;sv();$('calc').disabled=false;draw();
+ $('cs').textContent=bad>1?T('地图暂时连不上，请稍后再试，或按“路程”看实际距离。','The map service is not responding. Try again later or tap Route.'):''}
+async function seek(){const my=++busy,q=o.q.trim();$('calc').disabled=true;$('cs').textContent=T('正在找这个地方…','Looking for this place…');let L=[];
+ try{L=await osm(q,null,0)}catch(e){L=null}if(my!=busy)return;$('calc').disabled=false;
+ if(L&&L.length){spot={q,c:[L[0].lat,L[0].lon]};draw();$('cs').textContent=T('找到：','Found: ')+L[0].text.split(',').slice(0,4).join(',')}
+ else $('cs').textContent=L?T('地图上找不到，请换个写法，或输入 postcode。','Not found on the map. Try another spelling or a postcode.'):T('地图暂时连不上，请稍后再试。','The map service is not responding. Try again later.')}
+let spot=null;
 const inK=r=>r.k==o.k&&!(o.k=='h'&&o.v=='y'&&!r.tg);
-function find(){from=null;
+function find(){const G=find0();if(!calc||!from)return G;const A=G.flatMap(g=>g.L),Y=A.filter(gp).sort((x,y)=>pd(from.c,x)-pd(from.c,y)),N=A.filter(x=>!gp(x));return[{t:T('已算出距离，由近到远','Distance found, nearest first'),L:Y},{t:T('还没有准确位置','No exact position yet'),L:N}]}
+function find0(){from=null;
  const L=D.filter(r=>inK(r)&&(!o.h||o.k=='h'||r.h24)),far=o.k=='h'?45:20;
  const byd=(A,c)=>A.map(r=>[km(c,r.c),r]).sort((a,b)=>a[0]-b[0]);
- if(me){from={c:me,n:T('您现在的位置','your location'),o:''};return[{t:T('离您最近','Nearest to you'),L:byd(L,me).slice(0,60).map(x=>x[1])}]}
+ if(me){from={c:me,n:T('您的位置','your location'),o:''};return[{t:T('离您最近','Nearest to you'),L:byd(L,me).slice(0,60).map(x=>x[1])}]}
  let q=o.q.trim().toLowerCase();
+ if(spot&&spot.q==o.q.trim()){from={c:spot.c,n:spot.q,o:spot.q+', Malaysia'};return[{t:'',L:byd(L,spot.c).filter(x=>x[0]<far).slice(0,60).map(x=>x[1])}]}
  if(q){
   if(/^\d{5}$/.test(q)){const a=L.filter(r=>r.pc==q),c=pos(q);if(c)from={c,n:'postcode '+q,o:q+', Malaysia',pc:q};const b=c?byd(L.filter(r=>r.pc!=q),c).filter(x=>x[0]<far).slice(0,40).map(x=>x[1]):[];
    return[{t:T('同一个 postcode ','Same postcode ')+q,L:a},{t:T('附近地区','Nearby areas'),L:b}]}
@@ -107,9 +144,12 @@ function find(){from=null;
   let b=[];if(from&&a.length<25){const S=new Set(a);b=byd(L.filter(r=>!S.has(r)),from.c).filter(x=>x[0]<far).slice(0,30).map(x=>x[1])}
   return[{t:'',L:a},{t:T('附近地区','Nearby areas'),L:b}]}
  return[{t:'',L:L.filter(r=>(!o.st||r.s==o.st)&&(!o.ar||r.a2==o.ar))}]}
-const dist=r=>{if(!from)return'';if(from.id==r)return T('您查的','Your search');const d=km(from.c,r.c);if(from.pc&&from.pc==r.pc)return T('同 postcode','Same postcode');return d<3?T('约 3 km 内','Within 3 km'):T('约 ','About ')+(d<100?Math.round(d):Math.round(d/10)*10)+' km'};
-const card=r=>{const dt=dist(r);const g=encodeURIComponent(r.n+', '+r.a),ph=r.p.split('/').map(x=>x.replace(/\(.*?\)/g,'').trim()).filter(Boolean);
- return `<article><h4>${esc(r.n)}${dt?`<span class="km">${dt}</span>`:''}${r.h24?`<span class="g24">${T('24 小时','24 hours')}</span>`:''}</h4><p>${esc(r.a)}</p>${r.k=='h'?`<p class="hr">${r.old?T('以前叫 ','Formerly ')+esc(r.old)+'<br>':''}${r.dep?T('名单注明：入院要押金','Listed: deposit required on admission'):T('名单注明：入院不用押金','Listed: no deposit on admission')}</p>`:''}${r.hr.length?`<p class="hr">${r.hr.map(esc).join('<br>')}</p>`:''}<div class="ac">${ph.map(x=>{const d=x.replace(/\D/g,'');return d.length>8&&d[0]=='0'?`<a class="t" href="tel:+6${d}">${T('打电话 ','Call ')}${esc(x)}</a>`:`<span>${esc(x)}</span>`}).join('')}<a href="https://waze.com/ul?q=${g}&navigate=yes" target="_blank" rel="noopener">Waze</a>${from&&from.id!=r?`<a href="https://www.google.com/maps/dir/?api=1${from.o?'&origin='+encodeURIComponent(from.o):''}&destination=${g}&travelmode=driving" target="_blank" rel="noopener" aria-label="Google Maps">${T('路程','Route')}</a>`:`<a href="https://www.google.com/maps/search/?api=1&query=${g}" target="_blank" rel="noopener" aria-label="Google Maps">Maps</a>`}</div></article>`};
+const near1=()=>{const g=find();return g[0]&&g[0].L[0]};
+const dist=r=>{if(!from)return'';if(from.id==r)return T('您查的','Your search');const g=gp(r),d=km(from.c,g||r.c);
+ if(g)return(g[2]?T('约 ','About '):'')+(d<1?Math.max(100,Math.round(d*10)*100)+' m':(d<10?d.toFixed(1):Math.round(d))+' km');
+ return d<4?T('同一区','Same area'):T('约 ','About ')+(d<100?Math.round(d):Math.round(d/10)*10)+' km'};
+const card=(r,i)=>{const dt=dist(r),t1=calc&&i===0&&gp(r);const g=encodeURIComponent(r.n+', '+r.a),ph=r.p.split('/').map(x=>x.replace(/\(.*?\)/g,'').trim()).filter(Boolean);
+ return `<article><h4>${esc(r.n)}${dt?`<span class="km${t1?' top1':''}">${t1?T('最近 ','Nearest '):''}${dt}</span>`:''}${r.h24?`<span class="g24">${T('24 小时','24 hours')}</span>`:''}</h4><p>${esc(r.a)}</p>${r.k=='h'?`<p class="hr">${r.old?T('以前叫 ','Formerly ')+esc(r.old)+'<br>':''}${r.dep?T('名单注明：入院要押金','Listed: deposit required on admission'):T('名单注明：入院不用押金','Listed: no deposit on admission')}</p>`:''}${r.hr.length?`<p class="hr">${r.hr.map(esc).join('<br>')}</p>`:''}<div class="ac">${ph.map(x=>{const d=x.replace(/\D/g,'');return d.length>8&&d[0]=='0'?`<a class="t" href="tel:+6${d}">${T('打电话 ','Call ')}${esc(x)}</a>`:`<span>${esc(x)}</span>`}).join('')}<a href="https://waze.com/ul?q=${g}&navigate=yes" target="_blank" rel="noopener">Waze</a>${from&&from.id!=r?`<a href="https://www.google.com/maps/dir/?api=1${from.o?'&origin='+encodeURIComponent(from.o):''}&destination=${g}&travelmode=driving" target="_blank" rel="noopener" aria-label="Google Maps">${T('路程','Route')}</a>`:`<a href="https://www.google.com/maps/search/?api=1&query=${g}" target="_blank" rel="noopener" aria-label="Google Maps">Maps</a>`}</div></article>`};
 function sel(){const L=D.filter(inK),c={},a={};L.forEach(r=>{c[r.s]=(c[r.s]||0)+1;if(r.s==o.st)a[r.a2]=(a[r.a2]||0)+1});
  $('st').innerHTML=`<option value="">${T('全部','All')}</option>`+Object.keys(c).sort().map(s=>`<option value="${esc(s)}">${esc(T(SZ[s]+' '+s,s))} (${c[s]})</option>`).join('');$('st').value=o.st;
  if(o.ar&&!a[o.ar])o.ar='';
@@ -126,14 +166,18 @@ function draw(){
  if(!o.k)return;
  if(!D.length)return;sel();
  try{localStorage.setItem('gefind',JSON.stringify(o))}catch(e){}
- if(!me&&!o.q.trim()&&!o.st){$('sum').textContent=T('选州属或输入地区，就会列出来。','Choose a state or type an area.');$('res').innerHTML=$('fr').textContent='';$('more').hidden=true;return}
+ if(!me&&!o.q.trim()&&!o.st){$('sum').textContent=T('选州属或输入地区，就会列出来。','Choose a state or type an area.');$('res').innerHTML=$('fr').textContent=$('cs').textContent='';$('calc').hidden=true;$('more').hidden=true;return}
  const G=find(),n=G.reduce((a,g)=>a+g.L.length,0),n0=G[0].L.length;
- $('sum').textContent=n?(G[1]&&!n0?T(`附近有 ${n} 家`,`${n} nearby`):G[1]?T(`找到 ${n0} 家`,`${n0} found`)+(G[1].L.length?T(`，另有附近 ${G[1].L.length} 家`,`, plus ${G[1].L.length} nearby`):''):T(`找到 ${n} 家`,`${n} found`)):'';
- $('fr').textContent=n&&from?T(`距离从 ${from.n} 算起，是直线估算，可能差几公里。按“路程”看 Google Maps 的实际距离。`,`Distances are straight-line estimates from ${from.n} and can be a few km off. Tap Route for the actual drive.`):'';
- let left=lim,h='';for(const g of G){const p=g.L.slice(0,left);left-=p.length;if(p.length)h+=(g.t?`<h3>${esc(g.t)}</h3>`:'')+p.map(card).join('')}
+ $('sum').textContent=calc&&from?T(`算出 ${n0} 家的距离，还有 ${n-n0} 家没有`,`${n0} measured, ${n-n0} not yet`):n?(G[1]&&!n0?T(`附近有 ${n} 家`,`${n} nearby`):G[1]?T(`找到 ${n0} 家`,`${n0} found`)+(G[1].L.length?T(`，另有附近 ${G[1].L.length} 家`,`, plus ${G[1].L.length} nearby`):''):T(`找到 ${n} 家`,`${n} found`)):'';
+ const done=calc&&from;
+ $('fr').textContent=!n||!from?'':done&&G[0].L.length?T(`从${me?'':' '}${from.n}${me?'':' '}算起的直线距离。开车会远一点，按“路程”看。`,`Straight-line distance from ${from.n}. Driving is a bit further; tap Route.`):T(`从${me?'':' '}${from.n}${me?'':' '}算起。“同一区”表示还没算出准确距离。`,`From ${from.n}. "Same area" means the exact distance is not worked out yet.`);
+ const left0=from?G.flatMap(g=>g.L).filter(r=>GC[gk(r)]===undefined).length:0,lost=!n&&o.q.trim()&&!/^\d+$/.test(o.q.trim());
+ $('calc').hidden=!(lost||(from&&n>1&&(left0||!calc)));$('calc').dataset.m=lost?'s':'c';$('calc').textContent=lost?T('在地图上找这个地方','Find this place on the map'):calc?T('再比较多 12 家','Compare 12 more'):T('算出哪家最近','Work out which is nearest');
+ let left=lim,h='';for(const g of G){const p=g.L.slice(0,left);left-=p.length;if(p.length)h+=(g.t?`<h3>${esc(g.t)}</h3>`:'')+p.map((x,i)=>card(x,h||g!==G[0]?-1:i)).join('')}
  $('res').innerHTML=n?h:`<div class="no">${T('没有找到。试试只输入地区名，例如 Cheras，或者','Nothing found. Try just an area name, such as Cheras, or ')}<a href="https://wa.me/60174923716" target="_blank" rel="noopener">${T('WhatsApp 问我','WhatsApp me')}</a></div>`;
  $('more').hidden=n<=lim;$('more').textContent=T(`显示更多（还有 ${n-lim} 家）`,`Show more (${n-lim} left)`)}
-const go=f=>{f();lim=15;draw()};
+const go=f=>{f();lim=15;calc=false;busy++;$('calc').disabled=false;$('cs').textContent='';draw()};
+$('calc').onclick=()=>$('calc').dataset.m=='s'?seek():runCalc();
 $('kt').onclick=()=>go(()=>{o.v='y';o.k='t'});$('kh').onclick=()=>go(()=>{o.v='n';o.k='h'});$('y1').onclick=()=>go(()=>o.k='t');$('y2').onclick=()=>go(()=>o.k='h');
 $('q').value=o.q;$('q').oninput=()=>go(()=>{o.q=$('q').value;me=null;if(o.q.trim())o.st=o.ar=''});$('q').onkeydown=e=>{if(e.key=='Enter')$('q').blur()};
 $('st').onchange=()=>go(()=>{o.st=$('st').value;o.ar='';o.q=$('q').value='';me=null});$('ar').onchange=()=>go(()=>o.ar=$('ar').value);
